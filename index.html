@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Nossa Árvore</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="As pessoas, as fotos e as histórias da família em um só lugar.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Nossa Árvore">
+<meta property="og:title" content="Nossa Árvore: a história da família">
+<meta property="og:description" content="Aniversários, encontros, fotos antigas e histórias. Toque para entrar.">
+<meta property="og:image" content="https://nossaarvore.com.br/capa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Um ipê amarelo com os rostos de uma família">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc928">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script>
+// Endereço do sistema no Google. Só mude se fizer uma implantação nova, com outro link.
+var SISTEMA = 'https://script.google.com/macros/s/AKfycbx5JiwZsu7fXSAk3ZgVYohO3hIA3XVRd-kdtmTnxcRVpuHmU8rb-CqCFJQghQMKBLHIQw/exec';
+var f = (new URLSearchParams(location.search).get('f') || '').replace(/[^a-z0-9]/gi, '');
+// Quem chega por um convite vai direto para a árvore da família dele
+if (f || location.hash.length > 1) location.replace(SISTEMA + (f ? '?f=' + f : '') + location.hash);
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#ffc928;color:#2b1b3d;font:600 18px/1.5 Poppins,system-ui,sans-serif;display:grid;place-items:center;padding:24px}
+main{display:grid;gap:12px 56px;align-items:center;max-width:1060px}
+img{width:min(78vw,480px);height:auto;margin:auto;display:block}
+h1{font-size:clamp(52px,11vw,104px);line-height:1;letter-spacing:-.04em;margin:0 0 18px}
+p{margin:0 0 22px;max-width:30em}
+a{display:inline-block;background:#0e7c5a;color:#fff;font-weight:700;text-decoration:none;border-radius:99px;padding:14px 30px}
+a:focus-visible{outline:4px solid #2b1b3d;outline-offset:3px}
+small{display:block;margin-top:22px;font-size:15px;max-width:30em}
+@media(min-width:800px){main{grid-template-columns:1fr 1fr}img{order:2}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
+</head>
+<body>
+<main>
+<img src="ipe.png" width="600" height="640" alt="Um ipê amarelo com os rostos de uma família">
+<div>
+<h1>Nossa Árvore</h1>
+<p>As pessoas, as fotos e as histórias da família em um só lugar.</p>
+<a href="https://script.google.com/macros/s/AKfycbx5JiwZsu7fXSAk3ZgVYohO3hIA3XVRd-kdtmTnxcRVpuHmU8rb-CqCFJQghQMKBLHIQw/exec">Entrar com o código</a>
+<small>Recebeu um convite? Toque no link da mensagem para ir direto à árvore da sua família.</small>
+</div>
+</main>
+</body>
+</html>
